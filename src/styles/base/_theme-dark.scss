@@ -35,3 +35,16 @@
   --brand-100:#17233b;
   --brand-meta: color-mix(in srgb, var(--surface) 92%, #fff 8%);
 }
+
+
+.app-theme-root input,
+.search-input {
+  background-color: var(--surface);
+  color: var(--fg);
+  border-color: var(--border);
+}
+
+.app-theme-root input::placeholder,
+.search-input::placeholder {
+  color: var(--fg-muted);
+}
