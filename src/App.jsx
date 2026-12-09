@@ -4,6 +4,7 @@ import Footer from "./components/Footer.jsx";
 import Home from "./pages/Home.jsx";
 import About from "./pages/About.jsx";
 import {useState} from "react";
+import Contacts from "./pages/Contacts.jsx";
 
 
 function App() {
@@ -16,6 +17,7 @@ function App() {
             <main className="main">
                 {page === "home" && <Home/>}
                 {page === "about" && <About/>}
+                {page === "contacts" && <Contacts/>}
             </main>
             <Footer/>
         </div>

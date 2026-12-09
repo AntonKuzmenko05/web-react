@@ -13,11 +13,11 @@ export default function Header({onNavigate}) {
 
     return (
         <header className="header">
-            <h1 className="header__title">Лабораторна робота № 10</h1>
+            <h1 className="header__title">Лабораторна робота № 11</h1>
             <nav className="nav" aria-label="Головна навігація">
                 <a className="nav__link" href="#" onClick={(e) => go(e, 'home')}>Головна</a>
                 <a className="nav__link" href="#" onClick={(e) => go(e, 'about')}>Про нас</a>
-                <a className="nav__link" href="#" onClick={(e) => e.preventDefault()}>Контакти</a>
+                <a className="nav__link" href="#" onClick={(e) => go(e, 'contacts')}>Контакти</a>
                 <div className="flex ml-auto gap-0.5">
                     <button
                         type="button"
