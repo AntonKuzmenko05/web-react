@@ -48,3 +48,18 @@
 .search-input::placeholder {
   color: var(--fg-muted);
 }
+
+
+.app-theme-root input,
+.app-theme-root textarea,
+.search-input {
+  background-color: var(--surface);
+  color: var(--fg);
+  border-color: var(--border);
+}
+
+.app-theme-root input::placeholder,
+.app-theme-root textarea::placeholder,
+.search-input::placeholder {
+  color: var(--fg-muted);
+}
